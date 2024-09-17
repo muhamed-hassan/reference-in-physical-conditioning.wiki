@@ -1,3 +1,5 @@
+![20490577](https://github.com/user-attachments/assets/fc91ed88-fb42-4d87-b738-f0a1a7e38947)
+
 # Basic physical conditioning program to level up your fitness a bit as a male:
 
 Assume a week that consists of 7 days. Do this program 3 days per week as below example based on your preference.
