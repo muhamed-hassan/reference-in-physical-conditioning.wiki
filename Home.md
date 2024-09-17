@@ -15,3 +15,17 @@
 ![istockphoto-1312846609-1024x1024](https://github.com/user-attachments/assets/1ff166e9-7ecb-4da7-a78c-98d722be5859)
 
 ![2016-01-19-1453224936-4778807-worstmain](https://github.com/user-attachments/assets/2ab17a4e-bea5-44bf-918f-5ee7f6e282eb)
+
+# Squat:
+
+![1280-484915530-man-showing-a-squat-exercise](https://github.com/user-attachments/assets/335357e3-6252-4471-9a2c-7f0bef918cc3)
+
+# Pull ups:
+
+![man-doing-regular-pull-up-bodyweight-fitness-back-workout-exercise-an-educational-illustration-on-a-white-background-vector](https://github.com/user-attachments/assets/d397a72c-4c5e-4454-be7b-17cb3af38c1f)
+
+![AYcMeJ7x5WRHH9SaFRi9mX-1200-80](https://github.com/user-attachments/assets/f47a907c-b036-425f-b410-a6f89773f2f1)
+
+# Handstand:
+
+![pushupheadstands](https://github.com/user-attachments/assets/912598a5-cc87-45ce-bd9a-f049e4869e2a)
