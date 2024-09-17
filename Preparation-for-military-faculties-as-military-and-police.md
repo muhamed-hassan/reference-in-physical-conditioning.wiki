@@ -6,4 +6,4 @@ Assume a week that consists of 7 days. Do this program 3 days per week as below 
 
 **`3 days with 1 day rest between each for recovery purposes as a beginner:`** Sunday, Tuesday, Thursday
 
-A program consists of cycles. Each cycle consists of fitness items. Each fitness item is a Physical effort from certain type as push-ups for instance.
+A program consists of cycles. Each cycle consists of fitness items. Each fitness item is a physical effort from a certain type as push-ups for instance.
