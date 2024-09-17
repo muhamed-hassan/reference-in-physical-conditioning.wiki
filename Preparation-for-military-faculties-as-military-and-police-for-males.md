@@ -16,5 +16,14 @@ As a beginner do 1 cycle per day. In the [next program](https://github.com/muham
 
 ## INDOOR-MODE AKA in your home:
 
+* [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
+
+* 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
+
+* 10 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
+
+* 10 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
+
+* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds 
 
 ## OUTDOOR-MODE AKA in public gardens:
