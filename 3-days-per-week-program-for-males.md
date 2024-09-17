@@ -27,4 +27,4 @@ This program consists of **2 cycles** when you start it. Then when you feel your
 
 * 20 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
 
-* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds
+* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 30 seconds
