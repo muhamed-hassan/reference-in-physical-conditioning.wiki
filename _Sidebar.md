@@ -1,0 +1,3 @@
+1. [Basic self physical conditioning program](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Basic-self-physical-conditioning-program)
+2. [Preparation for military faculties as military and police](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Preparation-for-military-faculties-as-military-and-police)
+3. [3 days per week program](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/3-days-per-week-program)
