@@ -7,3 +7,5 @@ Assume a week that consists of 7 days. Do this program 3 days per week as below 
 **`3 days with 1 day rest between each for recovery purposes as a beginner:`** Sunday, Tuesday, Thursday
 
 A program consists of cycles. Each cycle consists of fitness items. Each fitness item is a physical effort from a certain type as push-ups for instance.
+
+As a beginner do 1 cycle per day. In the next program you'll find advanced things, if you need to level up your fitness more, and it is good to do it after enrollment to maintain your physique.
