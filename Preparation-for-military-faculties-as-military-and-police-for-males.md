@@ -2,6 +2,8 @@
 
 # Basic physical conditioning program to level up your fitness a bit as a male:
 
+It's better to start preparation on the **first year** of the `secondary school`.
+
 Assume a week that consists of 7 days. Do this program 3 days per week as below example based on your preference.
 
 **`WEEK:`** Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
@@ -29,3 +31,13 @@ As a beginner do 1 cycle per day. In the [next program](https://github.com/muham
 * 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds 
 
 ## OUTDOOR-MODE AKA in public gardens:
+
+* [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
+
+* 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
+
+* 10 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
+
+* 10 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
+
+* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds
