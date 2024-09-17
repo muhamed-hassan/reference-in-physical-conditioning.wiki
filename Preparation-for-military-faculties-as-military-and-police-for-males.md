@@ -32,7 +32,7 @@ As a beginner do 1 cycle per day. In the [next program](https://github.com/muham
 
 ## OUTDOOR-MODE AKA in public gardens:
 
-* [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
+* [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
 
 * 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
 
