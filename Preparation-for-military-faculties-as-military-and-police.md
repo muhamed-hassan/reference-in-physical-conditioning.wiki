@@ -1,4 +1,4 @@
-# Basic physical conditioning program to level up your fitness a bit:
+# Basic physical conditioning program to level up your fitness a bit as a male:
 
 Assume a week that consists of 7 days. Do this program 3 days per week as below example based on your preference.
 
