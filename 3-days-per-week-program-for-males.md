@@ -2,6 +2,8 @@
 
 This program consists of **2 cycles** when you start it. Then when you feel your stamina is increased, you can add **one more cycle** to the program till **4 cycles `maximum`**.
 
+**2 minutes rest** between **each cycle** to organize your breathing while you **still standing**.
+
 ***
 ***
 
