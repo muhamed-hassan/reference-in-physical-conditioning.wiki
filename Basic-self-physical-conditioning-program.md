@@ -26,7 +26,7 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)]
-  - min 2 hours: 1 boiled [potatoes](https://en.wikipedia.org/wiki/Potato) 🥔
+  - min 2 hours: 1 boiled [potatoes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-8---ingredients-quantity-is-based-on-your-preference) 🥔
   - 30 mins:
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
     - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
