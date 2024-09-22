@@ -23,6 +23,8 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 ### [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day:
 
+Be aware of [fake nutrition 🛡 ⚠](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Fake-nutrition).
+
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)]
