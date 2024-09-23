@@ -21,7 +21,7 @@
 ***
 ***
 
-## Monstrous body:
+## Then the result is monstrous bodies:
 
 ![women-bodybuilder](https://github.com/user-attachments/assets/2fd8f101-91f7-4605-818f-27e2409b8b40)
 
