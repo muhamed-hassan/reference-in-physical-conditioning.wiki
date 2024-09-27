@@ -27,7 +27,7 @@ Be aware of [fake nutrition 🛡 ⚠](https://github.com/muhamed-hassan/referenc
 
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 
-* `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)]
+* `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)] => **You have to eat something before the exercise to get enough energy to avoid being exhausted**
   - min 2 hours: 1 boiled [potatoes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-8---ingredients-quantity-is-based-on-your-preference) 🥔
   - 30 mins:
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
