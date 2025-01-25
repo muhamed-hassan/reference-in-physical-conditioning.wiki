@@ -107,7 +107,7 @@ There is no need to doing sporting activities inside the education phase AKA sch
 
 Those ones shall be done under certain controlled conditions via the practitioner as mentioned at the beginning of the page.
 
-Faculty of physical-education and alikes who do the same function shall be evaporated due to their terror effects on the society as ignorance.
+[Faculty of physical-education](https://en.wikipedia.org/wiki/Physical_education) and alikes who do the same function shall be evaporated due to their terror effects on the society as ignorance.
 
 The taught theories inside those sex-shops belongs to the faculties that graduates staff to the #security_authorities AKA military and police ones.
 
