@@ -109,6 +109,10 @@ Be clean always mate and stay safe 💪 🧠.
 
 ![20150902-123802](https://github.com/user-attachments/assets/a53596c4-39d1-418d-aad6-bcd381b5673c)
 
+![middelburg-skatepark-by-nine-yards-drone-5](https://github.com/user-attachments/assets/f5fa20e0-3067-4f44-959a-929d29701f9a)
+
+![VC_Skateparks_MagdalenaEckeYMCA_Supplied_IMG_5676_RT_1280x640](https://github.com/user-attachments/assets/09710027-3407-434a-a5a0-d9c160d4d9b7)
+
 ***
 
 ![HERO_Blenheim-Palace-Gardens_Credit_Alamy_2GHXTDM](https://user-images.githubusercontent.com/17825804/234860456-e2d8a0fc-568c-4254-940e-82cf55a5a9d7.png)
