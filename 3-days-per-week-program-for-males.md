@@ -21,7 +21,7 @@ This program consists of **2 cycles** when you start it. Then when you feel your
 
 * 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 30 seconds 
 
-## OUTDOOR-MODE AKA in public gardens:
+## OUTDOOR-MODE AKA in public gardens or outdoor-gyms:
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
 
