@@ -33,4 +33,9 @@ This program consists of **2 cycles** when you start it. Then when you feel your
 
 * 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 30 seconds
 
+***
+***
+
+# [Modern warfare 😇 🎅](https://en.wikipedia.org/wiki/Modern_warfare):
+
 ![battlefield-4-city-2560-x-1600-b1ivhg025ducvcup](https://github.com/user-attachments/assets/94cadb1b-4ddd-4b0b-b8a8-42f5946ccb18)
