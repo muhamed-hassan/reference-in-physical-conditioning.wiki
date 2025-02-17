@@ -6,9 +6,9 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 ***
 
-![cartoon-little-happy-children-with-numbers-free-vector](https://user-images.githubusercontent.com/17825804/234858854-5216f7ec-952b-40ea-bcb8-4b05a27ae3fd.png)
+![simon-ghost-riley-1920-x-1080-wallpaper-1qmegef40e7hzj7a](https://github.com/user-attachments/assets/2e63d4d0-0b9a-4796-8c29-8f2bf4f7f7ac)
 
-### Exercise day:
+# Exercise day:
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or [Slow jumping rope](https://www.wikihow.com/Jump-Rope) in the fresh air
   - Min 10 mins during the 2 days of the weekend.
@@ -21,7 +21,7 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 ***
 
-### [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day:
+# [Nutritioning](https://en.wikipedia.org/wiki/Nutrition) tips on exercise day:
 
 Be aware of [fake nutrition 🛡 ⚠](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Fake-nutrition).
 
@@ -32,16 +32,21 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
   - 30 mins:
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
     - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
+
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
   - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
   - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section)
 
-***
+### General notes:
 
 * Eat nice food 🍽 AKA don't follow fucken rumors 🤮 💩 🤢 regarding healthy foods and diet. Eat / Drink what ever you like.
+
 * Keep away from [alcoholic drinks](https://en.wikipedia.org/wiki/Alcohol_and_health) ☠. 
+
 * [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [Fruits](https://en.wikipedia.org/wiki/Fruit).
+
 * [Water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
+
 * [Vitamins](https://en.wikipedia.org/wiki/Vitamin).
 
 [Why humans ONLY should eat/drink?](https://en.wikipedia.org/wiki/Metabolism)
@@ -57,7 +62,7 @@ Be clean always mate and stay safe 💪 🧠.
 ***
 ***
 
-### Samples of free outdoor-gyms globally:
+# Samples of free outdoor-gyms globally:
 
 ![Tir-na-Nog-1-min](https://user-images.githubusercontent.com/17825804/234859543-0785e7dd-66a1-4080-8b26-dce87b8f091d.png)
 
