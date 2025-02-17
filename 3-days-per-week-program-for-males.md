@@ -39,3 +39,10 @@ This program consists of **2 cycles** when you start it. Then when you feel your
 # [Modern warfare 😇 🎅](https://en.wikipedia.org/wiki/Modern_warfare):
 
 ![battlefield-4-city-2560-x-1600-b1ivhg025ducvcup](https://github.com/user-attachments/assets/94cadb1b-4ddd-4b0b-b8a8-42f5946ccb18)
+
+![1091589](https://github.com/user-attachments/assets/87893c28-b198-4d61-b1c7-11605bc62573)
+
+![ghost-recon-video-games-military-special-forces-wallpaper](https://github.com/user-attachments/assets/870948c7-0f03-47fc-9c9c-6081254a43bf)
+
+
+
