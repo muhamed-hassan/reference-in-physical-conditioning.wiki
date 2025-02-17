@@ -1,6 +1,6 @@
 ![20490577](https://github.com/user-attachments/assets/fc91ed88-fb42-4d87-b738-f0a1a7e38947)
 
-# Basic physical conditioning program to level up your fitness a bit as a male:
+# Basic physical conditioning program to level up your fitness a bit as a `MALE`:
 
 It's better to start preparation on the **first year** of the `secondary school`.
 
