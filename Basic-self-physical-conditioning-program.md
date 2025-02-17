@@ -43,11 +43,11 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 
 * Keep away from [alcoholic drinks](https://en.wikipedia.org/wiki/Alcohol_and_health) ☠. 
 
-* [Vegetables](https://en.wikipedia.org/wiki/Vegetable) and [Fruits](https://en.wikipedia.org/wiki/Fruit).
+* Eat [vegetables](https://en.wikipedia.org/wiki/Vegetable) and [fruits](https://en.wikipedia.org/wiki/Fruit).
 
-* [Water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
+* Drink [water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
 
-* [Vitamins](https://en.wikipedia.org/wiki/Vitamin).
+* Check the [vitamins](https://en.wikipedia.org/wiki/Vitamin) table.
 
 [Why humans ONLY should eat/drink?](https://en.wikipedia.org/wiki/Metabolism)
 
