@@ -50,8 +50,6 @@ Be clean always mate and stay safe 💪 🧠.
 
 ***
 
-> Source as a Reference [We don't memorize it mate 😇] from Quran: `( 173 ) He has only forbidden to you dead animals, blood, the flesh of swine, and that which has been dedicated to other than Allah. But whoever is forced [by necessity], neither desiring [it] nor transgressing [its limit], there is no sin upon him. Indeed, Allah is Forgiving and Merciful.` [Sura Al-Baqara - Aya 173]
-
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 90 ) O you who have believed, indeed, intoxicants, gambling, [sacrificing on] stone alters [to other than Allah], and divining arrows are but defilement from the work of Satan, so avoid it that you may be successful. ( 91 ) Satan only wants to cause between you animosity and hatred through intoxicants and gambling and to avert you from the remembrance of Allah and from prayer. So will you not desist?` [Sura Al-Maaida - Aya 90 to Aya 91]
 
 > Source as a Reference [We don't memorize it mate 😇] from Quran: `( 66 ) And indeed, for you in grazing livestock is a lesson. We give you drink from what is in their bellies - between excretion and blood - pure milk, palatable to drinkers. ( 67 ) And from the fruits of the palm trees and grapevines you take intoxicant and good provision. Indeed in that is a sign for a people who reason. ( 68 ) And your Lord inspired to the bee, "Take for yourself among the mountains, houses, and among the trees and [in] that which they construct. ( 69 ) Then eat from all the fruits and follow the ways of your Lord laid down [for you]." There emerges from their bellies a drink, varying in colors, in which there is healing for people. Indeed in that is a sign for a people who give thought.` [Sura An-Nahl - Aya 66 to Aya 69]
