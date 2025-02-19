@@ -6,8 +6,6 @@
 
 # Burpee:
 
-![CrossFit_Burpee](https://github.com/user-attachments/assets/8115ef04-ddf1-47f8-9b9a-7ab19b0d3ae8)
-
 ![BurpeeHobart2](https://github.com/user-attachments/assets/d94fde9e-4906-4e5b-bac5-312a85893a7a)
 
 # Pushups:
