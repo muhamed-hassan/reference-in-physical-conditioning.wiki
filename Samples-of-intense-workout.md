@@ -11,3 +11,7 @@
 ![handstand-push-up-683x1024](https://github.com/user-attachments/assets/e7d7cb15-0cb8-486d-8ca1-4eaf078a2ed6)
 
 ![joshbridges02-1068x712](https://github.com/user-attachments/assets/3571df4f-455b-4705-bef4-d2acbff43432)
+
+![kettlebell-workouts-for-men-1_1600x](https://github.com/user-attachments/assets/89c9ab4b-1e0c-4bc6-9eba-e4433283605e)
+
+![man-doing-kettlebell-overhead-squat](https://github.com/user-attachments/assets/26480dc2-bc52-4570-aebb-9141ed5b082f)
