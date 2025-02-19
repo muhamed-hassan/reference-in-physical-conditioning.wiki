@@ -14,7 +14,7 @@ Do not over exhaust yourself to avoid [muscles fatigue ❌](https://en.wikipedia
 
 A program consists of cycles. Each cycle consists of fitness items. Each fitness item is a physical effort from a certain type as push-ups for instance.
 
-As a beginner do 1 cycle per day. In the [next program](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/3-days-per-week-program-for-males) you'll find advanced things, if you need to level up your fitness more, and it is good to do it after enrollment to maintain your physique.
+As a beginner do 1 cycle per exercise-day. In the [next program](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/3-days-per-week-program-for-males) you'll find advanced things, if you need to level up your fitness more, and it is good to do it after enrollment to maintain your physique.
 
 Full body workout adjusts your shape over time as long as you make it a habit in your life schedule as eating and drinking, there is no silver bullet that can adjust your shape instantaneously.
 
