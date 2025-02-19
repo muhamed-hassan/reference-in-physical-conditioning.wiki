@@ -26,6 +26,8 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 
 * [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
 
+* 10 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
+
 * 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
 
 * 10 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
@@ -37,6 +39,8 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 ## OUTDOOR-MODE AKA in public gardens:
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
+
+* 10 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
 
 * 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
 
