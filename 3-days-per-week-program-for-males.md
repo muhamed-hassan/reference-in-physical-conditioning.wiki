@@ -13,6 +13,8 @@ This program consists of **2 cycles** when you start it. Then when you feel your
 
 * [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
 
+* 20 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
+
 * 20 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
 
 * 20 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
@@ -24,6 +26,8 @@ This program consists of **2 cycles** when you start it. Then when you feel your
 ## OUTDOOR-MODE AKA in public gardens or outdoor-gyms:
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
+
+* 20 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
 
 * 20 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
 
