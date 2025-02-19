@@ -53,7 +53,7 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 ***
 ***
 
-# Samples of [military exercises](https://en.wikipedia.org/wiki/Military_exercise) after enrollment:
+# Samples of [military exercises](https://en.wikipedia.org/wiki/Military_exercise) after enrollment 💪 📚 🧠 💯 🌍 ✅:
 
 ![FZM4FX7XBZEVNALXAIKQ3SMBFY](https://github.com/user-attachments/assets/39c31a89-997d-45f7-95a6-8cb99239224b)
 
