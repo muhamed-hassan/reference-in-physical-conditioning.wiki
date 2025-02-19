@@ -1,3 +1,5 @@
+# Heavy ones, for professional level:
+
 ![2024-07-12_32853](https://github.com/user-attachments/assets/c5eedc88-e5fd-4f34-9445-ee02e2204ec8)
 
 ![Crossfit_e02ad9bb-0b66-44cd-ad1c-efeb320aa0be](https://github.com/user-attachments/assets/3d75eeca-a866-4b86-a133-1282f53c1342)
