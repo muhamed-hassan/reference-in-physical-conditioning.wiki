@@ -53,3 +53,8 @@ The program consists of **2 cycles** at least. Then when you feel your stamina i
 ***
 
 ![British-Wallpapers-HD](https://github.com/user-attachments/assets/e7d657af-7041-4c3f-8e72-527347954bc6)
+
+***
+***
+
+# [Samples of intense workout](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Samples-of-intense-workout)
