@@ -1,6 +1,6 @@
 ![Archangel-Michael](https://github.com/user-attachments/assets/f95ccca6-8099-44b3-bb38-a8a01e214e5d)
 
-This program consists of **2 cycles** when you start it. Then when you feel your stamina is increased, you can add **one more cycle** to the program till **4 cycles `maximum`**.
+The program consists of **2 cycles** at least. Then when you feel your stamina is increased, you can add **one more cycle** to the program till **4 cycles `maximum`**.
 
 **2 minutes rest** between **each cycle** to organize your breathing while you **still standing**.
 
