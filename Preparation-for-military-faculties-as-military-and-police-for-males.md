@@ -115,4 +115,5 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 
 ![n-korea-condemns-drills-by-us-japan-s-korea-as-asian-nato](https://github.com/user-attachments/assets/2e06e3cf-d426-444a-a15c-87870e2eb7ce)
 
+![facebook_1740061736831_7298347903040066446](https://github.com/user-attachments/assets/eb60a626-da26-4581-a9dd-eb3943f04934)
 
