@@ -10,10 +10,15 @@ Suggested clothes is **cotton ones** as this [example](https://github.com/muhame
 
 # Exercise day:
 
-* [Slow jogging](https://www.wikihow.com/Start-Jogging) or [Slow jumping rope](https://www.wikihow.com/Jump-Rope) in the fresh air
-  - Min 10 mins during the 2 days of the weekend.
+* Do slow full body movement for long time. You have 2 options from the below:
+  - Walking in public gardens for 30 minutes. **`OR`**
+  - [Slow jogging](https://www.wikihow.com/Start-Jogging) or [Slow jumping rope](https://www.wikihow.com/Jump-Rope) in the fresh air
+    - Min 10 mins during the 2 days of the weekend.
+  
+* This basic item works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
+
 * You can add extra items to the program later according to the [stamina](https://en.wikipedia.org/wiki/Endurance) of your body. 
-* Those basic items works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
+
 * Physical conditioning references upon need:
   - [Aerobic conditioning](https://en.wikipedia.org/wiki/Aerobic_conditioning)
   - [Exercise](https://en.wikipedia.org/wiki/Exercise) 
