@@ -41,6 +41,9 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
   - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
   - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section)
+    - or using vegetarian recipes as:
+      - [yellow lentil](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-6---ingredients-quantity-is-based-on-your-preference)
+      - [brown lentil](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-7---ingredients-quantity-is-based-on-your-preference)
 
 ### General notes:
 
