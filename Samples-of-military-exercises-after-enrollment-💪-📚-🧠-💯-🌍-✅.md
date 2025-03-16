@@ -1,5 +1,7 @@
 # What is a [military exercise](https://en.wikipedia.org/wiki/Military_exercise) after enrollment?
 
+![Top-10-Facts-about-UK-Special-Forces-SAS-SAS-and-the-Iraq-War](https://github.com/user-attachments/assets/03ac04d9-0a86-4331-8533-8710b92788ea)
+
 ![FZM4FX7XBZEVNALXAIKQ3SMBFY](https://github.com/user-attachments/assets/39c31a89-997d-45f7-95a6-8cb99239224b)
 
 ![military-style-training-do-you-have-what-it-takes-header-v2-960x540](https://github.com/user-attachments/assets/c9cf0455-8c34-44c5-a7e6-052ccd90efe9)
