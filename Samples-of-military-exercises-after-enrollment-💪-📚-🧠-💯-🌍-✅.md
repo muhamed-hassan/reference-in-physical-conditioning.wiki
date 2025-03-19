@@ -1,4 +1,4 @@
-# What is a [military exercise](https://en.wikipedia.org/wiki/Military_exercise) after enrollment?
+# What is a [military exercise](https://en.wikipedia.org/wiki/Military_exercise)?
 
 ![Top-10-Facts-about-UK-Special-Forces-SAS-SAS-and-the-Iraq-War](https://github.com/user-attachments/assets/03ac04d9-0a86-4331-8533-8710b92788ea)
 
