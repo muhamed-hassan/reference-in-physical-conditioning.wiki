@@ -79,3 +79,53 @@
 ![Best-Special-Forces-Knives-0-Hero-1087x725](https://github.com/user-attachments/assets/e23bf462-f3bc-4f41-a00f-207f03dc48da)
 
 ![Jensen-img-1](https://github.com/user-attachments/assets/6b3ca8b4-bb47-4dd1-a6ad-11d77e9a6dd4)
+
+![0817 NBASES training](https://github.com/user-attachments/assets/5bd36057-4c51-4b32-b654-38e4a053d56f)
+
+![66368_ajumperriggedinthera1doublebagstaticlinesystemexitsthec27jaircraft usarmycredit_458809](https://github.com/user-attachments/assets/536fab12-454b-41f8-b217-42e968889fdb)
+
+![070407-N-9851B-013](https://github.com/user-attachments/assets/34a346bc-3384-45f5-8c92-4575c180dd92)
+
+![150815-F-RE555-035](https://github.com/user-attachments/assets/d4969426-4af1-466c-8394-2f29ff0bc1e6)
+
+![160513-M-RP664-190](https://github.com/user-attachments/assets/3413dffd-c1a6-43ed-822d-63440dd890ae)
+
+![190805-A-BF261-0487Y](https://github.com/user-attachments/assets/502c9fa7-8585-49b4-b9e9-031f43d2b478)
+
+![2968834-scaled](https://github.com/user-attachments/assets/ff64a172-9d7a-4601-9965-d9526d4623e7)
+
+![7653474](https://github.com/user-attachments/assets/453c5576-13e3-4174-995c-382e81daf9b8)
+
+![7679158-1](https://github.com/user-attachments/assets/a61ccca9-205c-41b0-8228-7ed4fdebc252)
+
+![20230825army8624325_0243 jpg iifC0LvZMVN3069jYBMA zUlITJsXPN](https://github.com/user-attachments/assets/aabd1e45-c0ea-494d-8a40-487f56fce32d)
+
+![89618937-0-image-m-16_1726182108658](https://github.com/user-attachments/assets/e589fe5c-d3bf-4fe6-a4ba-0e797a9c1e84)
+
+![defending-america-031725-9](https://github.com/user-attachments/assets/110a9760-fb10-47d3-a621-01fdd549db67)
+
+![e73e7806196746e5a4af75f89ca6785b](https://github.com/user-attachments/assets/34bcc050-a363-42f0-9f03-cb5313e74eaf)
+
+![Fort-Campbells-2nd-Brigade-Combat-Team-Attack-Company-conduct-Live-Fire-Exercise-5](https://github.com/user-attachments/assets/58d410b2-d562-4e37-8e4d-4e43256646d1)
+
+![hell-week-01](https://github.com/user-attachments/assets/e323223a-194f-466e-bb4b-47e6565e11bb)
+
+![JKQBOTEJYBAQREBUKTYZJCHOWQ](https://github.com/user-attachments/assets/6ca02312-6b03-40d6-9ec3-40e897f37438)
+
+![MAREX2024-2](https://github.com/user-attachments/assets/343e9ed2-0776-480e-a6a3-4248a0027461)
+
+![marines-weapon-training-3](https://github.com/user-attachments/assets/b1d7b33f-448c-4019-a395-1e991daed2a0)
+
+![original (1)](https://github.com/user-attachments/assets/24508a5a-9f48-4c4e-87a6-546aae1d1339)
+
+![original (2)](https://github.com/user-attachments/assets/091db349-da5f-483c-bbce-316f0530b12d)
+
+![original](https://github.com/user-attachments/assets/318944b3-1179-4327-901d-28045b50d95b)
+
+![rm-obstacle-5c](https://github.com/user-attachments/assets/d4c65011-a32d-4bb0-a2a8-2b1f166038ed)
+
+![Royal-Navy-CS-3-image-3-scaled](https://github.com/user-attachments/assets/08964fb8-bf2d-4d5e-9870-75d9c41fa24e)
+
+![web-SH190002138](https://github.com/user-attachments/assets/3c7218d4-6441-448c-bf3a-96e6f9b70c3e)
+
+
