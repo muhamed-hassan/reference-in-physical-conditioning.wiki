@@ -33,17 +33,17 @@ Be aware of [fake nutrition 🛡 ⚠](https://github.com/muhamed-hassan/referenc
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)] => **You have to eat something before the exercise to get enough energy to avoid being [exhausted](https://en.wikipedia.org/wiki/Fatigue)**
-  - min 2 hours: 1 boiled [potatoes](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-8---ingredients-quantity-is-based-on-your-preference) 🥔
+  - min 2 hours: 1 boiled [potatoes 🥔](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
   - 30 mins:
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
     - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
 
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
   - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
-  - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Meats-section)
+  - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/self-care/wiki/Meats-section)
     - or using vegetarian recipes as:
-      - [yellow lentil](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-6---ingredients-quantity-is-based-on-your-preference)
-      - [brown lentil](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Samples-of-vegetarian-recipes#recipe-7---ingredients-quantity-is-based-on-your-preference)
+      - [yellow lentil](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
+      - [brown lentil](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)
 
 ### General notes:
 
