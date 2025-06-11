@@ -50,3 +50,11 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 
 * 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds
 
+***
+***
+
+# Its recommended to bring similar clothes as the below example, during the physical fitness tests:
+
+Black short, white t-shirt, cotton socks, running shoes.
+
+Bring towel as well to dry yourself after jumping into the swimming pool (testing your self confidence). 
