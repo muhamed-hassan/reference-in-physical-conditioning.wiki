@@ -58,3 +58,11 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 Black short, white t-shirt, cotton socks, running shoes.
 
 Bring towel as well to dry yourself after jumping into the swimming pool (testing your self confidence). 
+
+![Silverstick-Mens-Organic-Cotton-T-Shirt-White-Front](https://github.com/user-attachments/assets/7ceb5d4c-392d-4a21-92c0-f03cf52c014c)
+
+![JC7718_01_laydown](https://github.com/user-attachments/assets/60b0a4a2-f378-4fd0-bcd6-15fa8833587c)
+
+![NEW112351copy](https://github.com/user-attachments/assets/01e88a94-3279-49d6-aa3c-fda9f85f7590)
+
+![238-4312M16](https://github.com/user-attachments/assets/0903799c-1b1f-45e9-9f5b-94063fb5ad2c)
