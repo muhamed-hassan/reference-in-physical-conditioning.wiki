@@ -11,3 +11,10 @@
 ![FB_IMG_1753436132170](https://github.com/user-attachments/assets/f9af1a73-6147-47c4-b94a-b1fa8498fea4)
 
 ![FB_IMG_1752839200253](https://github.com/user-attachments/assets/b9699b2d-d4fa-4f03-8f5c-d02f2a82149c)
+
+![220617-M-NA519-1206](https://github.com/user-attachments/assets/818be0f1-5210-400c-9e95-f6dc30c8597b)
+
+![n-korea-condemns-drills-by-us-japan-s-korea-as-asian-nato](https://github.com/user-attachments/assets/2e06e3cf-d426-444a-a15c-87870e2eb7ce)
+
+![7653474](https://github.com/user-attachments/assets/453c5576-13e3-4174-995c-382e81daf9b8)
+
