@@ -1,5 +1,7 @@
 # What is a [military exercise](https://en.wikipedia.org/wiki/Military_exercise)?
 
+## [Samples of war tools](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Samples-of-war-tools)
+
 ![Top-10-Facts-about-UK-Special-Forces-SAS-SAS-and-the-Iraq-War](https://github.com/user-attachments/assets/03ac04d9-0a86-4331-8533-8710b92788ea)
 
 ![FZM4FX7XBZEVNALXAIKQ3SMBFY](https://github.com/user-attachments/assets/39c31a89-997d-45f7-95a6-8cb99239224b)
@@ -56,10 +58,6 @@
 
 ![SPMAGTF_19 2_Trains_with_Italians_in_Joint_Stars_190514-M-GJ479-0102](https://github.com/user-attachments/assets/9fa28767-3b23-44b2-b5f8-b8fb5c4fed67)
 
-![220617-M-NA519-1206](https://github.com/user-attachments/assets/818be0f1-5210-400c-9e95-f6dc30c8597b)
-
-![n-korea-condemns-drills-by-us-japan-s-korea-as-asian-nato](https://github.com/user-attachments/assets/2e06e3cf-d426-444a-a15c-87870e2eb7ce)
-
 ![facebook_1740061736831_7298347903040066446](https://github.com/user-attachments/assets/eb60a626-da26-4581-a9dd-eb3943f04934)
 
 ![MCMAP-Knife-Training](https://github.com/user-attachments/assets/402e854d-e4e6-4e2c-80cc-a9069877bb29)
@@ -91,8 +89,6 @@
 ![190805-A-BF261-0487Y](https://github.com/user-attachments/assets/502c9fa7-8585-49b4-b9e9-031f43d2b478)
 
 ![2968834-scaled](https://github.com/user-attachments/assets/ff64a172-9d7a-4601-9965-d9526d4623e7)
-
-![7653474](https://github.com/user-attachments/assets/453c5576-13e3-4174-995c-382e81daf9b8)
 
 ![7679158-1](https://github.com/user-attachments/assets/a61ccca9-205c-41b0-8228-7ed4fdebc252)
 
@@ -126,4 +122,19 @@
 
 ![web-SH190002138](https://github.com/user-attachments/assets/3c7218d4-6441-448c-bf3a-96e6f9b70c3e)
 
+![FB_IMG_1753071045373](https://github.com/user-attachments/assets/f7d13df8-7bf7-41af-a9e9-7a85d0e7f809)
+
+![FB_IMG_1753084216644](https://github.com/user-attachments/assets/931b3fb9-0f84-4551-85d1-ec0e25dac8cd)
+
+![FB_IMG_1753084319968](https://github.com/user-attachments/assets/24215db6-8f06-40df-9669-609b53ae1d0a)
+
+![FB_IMG_1753432787340](https://github.com/user-attachments/assets/c4b707f7-4dc2-4408-9e89-b8c23109497a)
+
+![FB_IMG_1753435578416](https://github.com/user-attachments/assets/6823dd3d-af16-4948-8faf-f48f29c9aad1)
+
+![FB_IMG_1753435640765](https://github.com/user-attachments/assets/8f3e351a-13f4-428a-8dd4-cb82cf4efa46)
+
+![FB_IMG_1751619714572](https://github.com/user-attachments/assets/bfb02146-edb3-4c17-8616-a3f32df0b66d)
+
+![FB_IMG_1752855899263](https://github.com/user-attachments/assets/61586c97-f2b0-49cd-96e3-c2ef5c7bf4da)
 
