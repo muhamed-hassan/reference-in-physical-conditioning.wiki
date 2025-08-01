@@ -14,8 +14,6 @@
 
 ![apft](https://github.com/user-attachments/assets/77387f72-16fe-4610-9092-ff56d1cbe494)
 
-![basic](https://github.com/user-attachments/assets/f20d6a6f-a127-43ea-8fbe-0ff9662ea093)
-
 ![6741bc6e1df15307658292](https://github.com/user-attachments/assets/4fd8e577-b392-4e5b-883e-e65ac645086f)
 
 ![140515-M-153MN-010](https://github.com/user-attachments/assets/93e7c251-5cf0-4808-acb0-f41b42837395)
