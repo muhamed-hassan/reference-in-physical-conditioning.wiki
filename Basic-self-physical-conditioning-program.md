@@ -23,6 +23,7 @@ It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Ma
   - [Aerobic conditioning](https://en.wikipedia.org/wiki/Aerobic_conditioning)
   - [Exercise](https://en.wikipedia.org/wiki/Exercise) 
   - [Physical fitness](https://en.wikipedia.org/wiki/Physical_fitness)
+  - [What is the cramp?](https://en.wikipedia.org/wiki/Cramp)
 
 ***
 
