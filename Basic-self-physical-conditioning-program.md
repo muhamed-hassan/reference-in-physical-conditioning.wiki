@@ -37,7 +37,7 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
   - min 2 hours: 1 boiled [potatoes 🥔](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
   - 30 mins:
     - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
-    - 1 spoon of [honey](https://en.wikipedia.org/wiki/Honey) 🍯
+    - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/self-care/wiki/Information-about-honey)
 
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
   - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
