@@ -1,11 +1,3 @@
-![781275](https://github.com/user-attachments/assets/cdb9957d-26ab-4eac-8dc8-bd7699510c2f)
-
-![HBO-146_kopia_-stor](https://github.com/user-attachments/assets/ce891b35-83a8-43f0-afa5-3b5bdf827e9f)
-
-![1159141](https://github.com/user-attachments/assets/5768b6f7-c081-4dc0-a6d0-a3b2ba40e1f5)
-
-![First-deliver-of-the-the-Infantry-Squad-Vehicle-GM-Defenses-first](https://github.com/user-attachments/assets/4093cc0b-024a-4302-befd-48ef1b629511)
-
 ![marines-military-operations-1y1w9ijuop6g5scb](https://github.com/user-attachments/assets/9b5deb62-1c80-477e-b261-d1f225187d2f)
 
 ![original](https://github.com/user-attachments/assets/3506d842-57d8-4f12-b1a2-555fcf492efb)
