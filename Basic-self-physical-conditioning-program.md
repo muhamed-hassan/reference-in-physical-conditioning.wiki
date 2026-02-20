@@ -8,6 +8,8 @@ It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Ma
 
 ![simon-ghost-riley-1920-x-1080-wallpaper-1qmegef40e7hzj7a](https://github.com/user-attachments/assets/2e63d4d0-0b9a-4796-8c29-8f2bf4f7f7ac)
 
+![Fhi6j6SX0AImz2T](https://github.com/user-attachments/assets/ee53fc64-edda-47b3-907d-d43c05c4d519)
+
 # Exercise day:
 
 * Do slow full body movement for long time. You have 2 options from the below:
