@@ -136,8 +136,6 @@ Be clean always mate and stay safe 💪 🧠.
 
 # After applying this kind of free gyms and roads in the public effectively, then there is no need to the `ministry-of-sports` which will be an effective cost reduction in a country's money to be distributed over something else useful.
 
-[Funny list](https://github.com/muhamed-hassan/production_deployment_syndrome/wiki/Fagots-inside-Information-Technology-and-Software-Industry-Across-the-Globe#martials-arts-section) of bullshit to check it out.
-
 ***
 ***
 
