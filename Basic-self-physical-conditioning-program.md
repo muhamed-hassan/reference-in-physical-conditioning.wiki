@@ -78,11 +78,6 @@ Be clean always mate and stay safe 💪 🧠.
 ***
 ***
 
-# After applying this kind of free gyms and roads in the public effectively, then there is no need to the `ministry-of-sports` which will be an effective cost reduction in a country's money to be distributed over something else useful.
-
-***
-***
-
 There is no need to doing sporting activities inside the education phase AKA school and university which are made via ignorants terrorists that have negative effects on the human body.
 
 Those ones shall be done under certain controlled conditions via the practitioner as mentioned at the beginning of the page.
