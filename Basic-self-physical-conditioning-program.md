@@ -1,5 +1,6 @@
-
 قَالَ رَسُولُ اللَّهِ ﷺ: ( المُؤْمِنُ الْقَوِيُّ خَيْرٌ وأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ )
+
+The Messenger of Allah (PBUH) said: “A believer who is strong (and healthy) is better and dearer to Allah than the weak believer.”
 
 ***
 
