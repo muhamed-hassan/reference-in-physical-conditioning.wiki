@@ -4,6 +4,8 @@
 
 It's better to start preparation on the **first year** of the `secondary school`.
 
+It is recommended to enroll into **mathematics section**, because it'll help you later during the education in military faculties (army or police).
+
 Assume a week that consists of 7 days. Do this program 3 days per week as below example based on your preference.
 
 **`WEEK:`** Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
