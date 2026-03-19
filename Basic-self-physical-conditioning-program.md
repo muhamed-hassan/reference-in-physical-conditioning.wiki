@@ -47,11 +47,11 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
     - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Information-about-honey)
 
 * `After exercise:` [recover your body by building healthy cells]
-  - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
-  - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/self-care/wiki/Meats-section) or [eggs](https://github.com/muhamed-hassan/self-care/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+  - min 30 mins: shower 🚿 using warm water
+  - after that a nice meal 🍽 that contain [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-meat-or-poultry-recipe) or [eggs](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
     - or using vegetarian recipes as:
-      - [yellow lentil](https://github.com/muhamed-hassan/self-care/wiki/Yellow-lentil-recipe)
-      - [brown lentil](https://github.com/muhamed-hassan/self-care/wiki/Brown-lentil-recipe)
+      - [yellow lentil](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Yellow-lentil-recipe)
+      - [brown lentil](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Brown-lentil-recipe)
 
 ### General notes:
 
