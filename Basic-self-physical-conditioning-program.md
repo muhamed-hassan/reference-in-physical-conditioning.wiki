@@ -42,9 +42,8 @@ Be aware of [fake nutrition 🛡 ⚠](https://github.com/muhamed-hassan/referenc
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)] => **You have to eat something before the exercise to get enough energy to avoid being [exhausted](https://en.wikipedia.org/wiki/Fatigue)**
-  - min 2 hours: 1 boiled [potatoes 🥔](https://github.com/muhamed-hassan/self-care/wiki/Potatoes-recipe)
   - 30 mins:
-    - 1 [banana](https://en.wikipedia.org/wiki/Banana) 🍌
+    - 1 banana 🍌
     - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/self-care/wiki/Information-about-honey)
 
 * `After exercise:` [recovery to build healthy [cells](https://en.wikipedia.org/wiki/Cell_(biology)))
