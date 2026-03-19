@@ -42,14 +42,17 @@ Be aware of [fake nutrition 🛡 ⚠](https://github.com/muhamed-hassan/referenc
 Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/Human_digestive_system)
 
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)] => **You have to eat something before the exercise to get enough energy to avoid being [exhausted](https://en.wikipedia.org/wiki/Fatigue)**
-  - 30 mins:
+  - **30 mins:**
     - 1 banana 🍌
     - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Information-about-honey)
 
 * `After exercise:` [recover your body by building healthy cells]
-  - min 30 mins: shower 🚿 using warm water
-  - after that a nice meal 🍽 that contain [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-meat-or-poultry-recipe) or [eggs](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
-    - or using vegetarian recipes as:
+  - have shower 🚿 using warm water
+  - after that eat a nice meal 🍽 that contain a [protein](https://en.wikipedia.org/wiki/Protein) 
+    - animal-sourced protein: 
+      - [meat or poultry](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Sample-meat-or-poultry-recipe)
+      - [eggs](https://github.com/muhamed-hassan/reference-in-cooking/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
+    - plant-sourced protein:
       - [yellow lentil](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Yellow-lentil-recipe)
       - [brown lentil](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Brown-lentil-recipe)
 
