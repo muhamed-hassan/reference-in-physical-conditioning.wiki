@@ -44,7 +44,7 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 * `Before exercise:` [[carbohydrates](https://en.wikipedia.org/wiki/Carbohydrate)] => **You have to eat something before the exercise to get enough energy to avoid being [exhausted](https://en.wikipedia.org/wiki/Fatigue)**
   - 30 mins:
     - 1 banana 🍌
-    - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/self-care/wiki/Information-about-honey)
+    - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/reference-in-cooking/wiki/Information-about-honey)
 
 * `After exercise:` [recover your body by building healthy cells]
   - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
