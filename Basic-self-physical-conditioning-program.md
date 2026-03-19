@@ -46,7 +46,7 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
     - 1 banana 🍌
     - 1 spoon of [honey 🍯](https://github.com/muhamed-hassan/self-care/wiki/Information-about-honey)
 
-* `After exercise:` [recover your body to build healthy cells]
+* `After exercise:` [recover your body by building healthy cells]
   - min 30 mins: [shower 🚿](https://en.wikipedia.org/wiki/Shower) using warm [water](https://en.wikipedia.org/wiki/Water)
   - after that a nice meal 🍽 which contains [protein](https://en.wikipedia.org/wiki/Protein) like [meat or poultry](https://github.com/muhamed-hassan/self-care/wiki/Meats-section) or [eggs](https://github.com/muhamed-hassan/self-care/wiki/The-safe-way-of-cooking-eggs-without-having-bad-smell)
     - or using vegetarian recipes as:
