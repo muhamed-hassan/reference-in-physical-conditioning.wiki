@@ -1,6 +1,10 @@
 ![Archangel-Michael](https://github.com/user-attachments/assets/f95ccca6-8099-44b3-bb38-a8a01e214e5d)
 
-The program consists of **2 cycles** at least. Then when you feel your stamina is increased, you can add **one more cycle** to the program till **4 cycles `at maximum`**.
+The program consists of 1 to 4 cycles. 
+
+When you feel your stamina is increased, then you can add **one more cycle** to the program till **4 cycles `at maximum`**.
+
+Try to do the repetitions as mentioned in each cycle to get the maximum out of your body even if you're exhausted.
 
 **2 minutes rest** between **each cycle** to organize your breathing while you **still standing**.
 
