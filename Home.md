@@ -20,6 +20,9 @@
 
 # [Pushup](https://en.wikipedia.org/wiki/Push-up):
 
+![military-push-ups](https://github.com/user-attachments/assets/e39e4afc-fbee-4a7c-a35e-b89ccf444a35)
+
+![pushups-exercise](https://github.com/user-attachments/assets/5e1ca0cb-63e7-4c91-8649-044eba8a9e1d)
 
 ***
 
