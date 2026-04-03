@@ -16,22 +16,16 @@ It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Ma
 
 ![Fhi6j6SX0AImz2T](https://github.com/user-attachments/assets/fd2a4a9a-fb03-4b77-987f-5536e630c54c)
 
-# Exercise day:
+# [Exercise](https://en.wikipedia.org/wiki/Exercise) day:
 
 * Do slow full body movement for long time. You have 2 options from the below:
   - Walking in public gardens for 30 minutes. **`OR`**
-  - [Slow jogging](https://www.wikihow.com/Start-Jogging) or [Slow jumping rope](https://www.wikihow.com/Jump-Rope) in the fresh air
-    - Min 10 mins during the 2 days of the weekend.
+  - [Jog slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#jogging) or [jump rope slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#rope-jumping) in the fresh air
+    - For 10 minutes at minimum till 20 minutes at maximum during the 2 days of the weekend.
   
 * This basic item works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
 
 * You can add extra items to the program later according to the [stamina](https://en.wikipedia.org/wiki/Endurance) of your body. 
-
-* Physical conditioning references upon need:
-  - [Aerobic conditioning](https://en.wikipedia.org/wiki/Aerobic_conditioning)
-  - [Exercise](https://en.wikipedia.org/wiki/Exercise) 
-  - [Physical fitness](https://en.wikipedia.org/wiki/Physical_fitness)
-  - [What is the cramp?](https://en.wikipedia.org/wiki/Cramp)
 
 ***
 
@@ -69,6 +63,8 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 * Check the [vitamins](https://en.wikipedia.org/wiki/Vitamin) table.
 
 [Why humans ONLY should eat/drink?](https://en.wikipedia.org/wiki/Metabolism)
+
+[What is the cramp?](https://en.wikipedia.org/wiki/Cramp)
 
 Be clean always mate and stay safe 💪 🧠.
 
