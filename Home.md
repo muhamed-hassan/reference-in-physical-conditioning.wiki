@@ -20,7 +20,6 @@
 
 # [Pushup](https://en.wikipedia.org/wiki/Push-up):
 
-![pullups-exercise](https://github.com/user-attachments/assets/3146a48d-1436-43d7-80e2-bf182c181f2a)
 
 ***
 
@@ -40,9 +39,7 @@
 
 # [Pull up](https://en.wikipedia.org/wiki/Pull-up):
 
-![man-doing-regular-pull-up-bodyweight-fitness-back-workout-exercise-an-educational-illustration-on-a-white-background-vector](https://github.com/user-attachments/assets/d397a72c-4c5e-4454-be7b-17cb3af38c1f)
-
-![AYcMeJ7x5WRHH9SaFRi9mX-1200-80](https://github.com/user-attachments/assets/f47a907c-b036-425f-b410-a6f89773f2f1)
+![pullups-exercise](https://github.com/user-attachments/assets/3146a48d-1436-43d7-80e2-bf182c181f2a)
 
 ***
 
