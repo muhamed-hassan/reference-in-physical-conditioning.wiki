@@ -10,15 +10,25 @@ Assume a week that consists of 7 days. Do this program 3 days per week as below 
 
 **`WEEK:`** Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday
 
-**`3 days with 1 day rest between each for recovery purposes as a beginner:`** Sunday, Tuesday, Thursday
+"Sunday, Tuesday, Thursday" for instance during the summer and winter long vacation.
+
+Do it 1 day on the vacation of the weekend, during the education times.
 
 Do not over exhaust yourself to avoid [muscles fatigue ❌](https://en.wikipedia.org/wiki/Muscle_fatigue).
 
-A program consists of cycles. Each cycle consists of fitness items. Each fitness item is a physical effort from a certain type as push-ups for instance.
+A program consists of cycles. Each cycle consists of fitness items. Each fitness item is a physical effort from a certain type as push-up for instance.
 
-As a beginner do 1 cycle per exercise-day. In the [next program](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/3-days-per-week-program-for-males) you'll find advanced things, if you need to level up your fitness more, and it is good to do it after enrollment to maintain your physique.
+**Full body workout** forms your shape over time as long as you make it as a habit in your life schedule as eating and drinking, there is no silver bullet that can adjust your shape instantaneously.
 
-Full body workout adjusts your shape over time as long as you make it a habit in your life schedule as eating and drinking, there is no silver bullet that can adjust your shape instantaneously.
+***
+
+The program consists of 1 to 4 cycles. 
+
+When you feel your stamina is increased, then you can add **one more cycle** to the program till **4 cycles `at maximum`**.
+
+Try to do the repetitions as mentioned in each cycle to get the maximum out of your body even if you're exhausted.
+
+**2 minutes rest** between **each cycle** to organize your breathing while you **still standing**.
 
 ***
 
@@ -26,38 +36,38 @@ Full body workout adjusts your shape over time as long as you make it a habit in
 
 ## INDOOR-MODE AKA in your home:
 
-* [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
+* [Jump rope slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#rope-jumping) or jump-in-your-place-slowly for 10 minutes at minimum and 20 minutes at maximum to get your body well warmed up
 
-* 10 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
+* 10 repetitions at minimum and 20 repetitions at maximum of [burpee](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#burpee)
 
-* 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
+* 10 repetitions at minimum and 20 repetitions at maximum of [push up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pushup)
 
-* 10 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
+* 10 repetitions at minimum and 20 repetitions at maximum of [sit up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#sit-up)
 
-* 10 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
+* 10 repetitions at minimum and 20 repetitions at maximum of [squat](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#squat)
 
-* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds 
+* 5 repetitions of [pull up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pull-up) or [handstand-on-the-wall](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#handstand) for 10 seconds at minimum and 30 seconds at maximum
 
-## OUTDOOR-MODE AKA in public gardens:
+## OUTDOOR-MODE AKA in [public gardens](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-public-gardens) or [outdoor-gyms](https://github.com/muhamed-hassan/safe_planet/wiki/Equipped-public-gardens):
 
-* [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 10 minutes to get your body well warmed up
+* [Jog slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#jogging) or jump-in-your-place-slowly for 10 minutes at minimum and 20 minutes at maximum to get your body well warmed up
 
-* 10 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
+* 10 repetitions at minimum and 20 repetitions at maximum of [burpee](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#burpee)
 
-* 10 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
+* 10 repetitions at minimum and 20 repetitions at maximum of [push up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pushup)
 
-* 10 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
+* 10 repetitions at minimum and 20 repetitions at maximum of [sit up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#sit-up)
 
-* 10 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
+* 10 repetitions at minimum and 20 repetitions at maximum of [squat](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#squat)
 
-* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 20 seconds
+* 5 repetitions of [pull up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pull-up) or [handstand-on-the-wall](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#handstand) for 10 seconds at minimum and 30 seconds at maximum
 
 ***
 ***
 
 # Its recommended to bring similar clothes as the below example, during the physical fitness tests:
 
-Black short, white t-shirt, cotton socks, running shoes.
+Black short, white t-shirt, cotton socks, running sneakers.
 
 Bring towel as well to dry yourself after jumping into the swimming pool (testing your self confidence). 
 
