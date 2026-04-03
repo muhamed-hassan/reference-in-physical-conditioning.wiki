@@ -24,7 +24,7 @@ A program consists of cycles. Each cycle consists of fitness items. Each fitness
 
 The program consists of 1 to 4 cycles. 
 
-When you feel your stamina is increased, then you can add **one more cycle** to the program till **4 cycles `at maximum`**.
+When you feel your [stamina](https://en.wikipedia.org/wiki/Endurance) is increased, then you can add **one more cycle** to the program till **4 cycles `at maximum`**.
 
 Try to do the repetitions as mentioned in each cycle to get the maximum out of your body even if you're exhausted.
 
