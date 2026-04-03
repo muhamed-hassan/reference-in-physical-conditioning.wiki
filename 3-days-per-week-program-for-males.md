@@ -15,36 +15,36 @@ Try to do the repetitions as mentioned in each cycle to get the maximum out of y
 
 ## INDOOR-MODE AKA in your home:
 
-* [Slow jumping rope](https://www.wikihow.com/Jump-Rope) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
+* [Jump rope slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#rope-jumping) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
 
-* 20 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
+* 20 repetitions of [burpee](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#burpee)
 
-* 20 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
+* 20 repetitions of [push up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pushup)
 
-* 20 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
+* 20 repetitions of [sit up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#sit-up)
 
-* 20 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
+* 20 repetitions of [squat](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#squat)
 
-* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 30 seconds 
+* 5 repetitions of [pull up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pull-up) or [handstand-on-the-wall](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#handstand) for 30 seconds 
 
 ## OUTDOOR-MODE AKA in public gardens or outdoor-gyms:
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
 
-* 20 repetitions of [burpee](https://en.wikipedia.org/wiki/Burpee_(exercise))
+* 20 repetitions of [burpee](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#burpee)
 
-* 20 repetitions of [push ups](https://en.wikipedia.org/wiki/Push-up) 
+* 20 repetitions of [push up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pushup)
 
-* 20 repetitions of [sit ups](https://en.wikipedia.org/wiki/Sit-up)
+* 20 repetitions of [sit up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#sit-up)
 
-* 20 repetitions of [squat](https://www.wikihow.life/Do-a-Squat)
+* 20 repetitions of [squat](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#squat)
 
-* 5 repetitions of [pull ups](https://en.wikipedia.org/wiki/Pull-up_(exercise)) or handstand-on-the-wall for 30 seconds
+* 5 repetitions of [pull up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pull-up) or [handstand-on-the-wall](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#handstand) for 30 seconds
 
 ***
 ***
 
-# [Modern warfare 😇 🎅](https://en.wikipedia.org/wiki/Modern_warfare):
+# Modern warfare 😇 🎅:
 
 ![battlefield-4-city-2560-x-1600-b1ivhg025ducvcup](https://github.com/user-attachments/assets/94cadb1b-4ddd-4b0b-b8a8-42f5946ccb18)
 
