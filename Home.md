@@ -20,9 +20,7 @@
 
 # [Pushup](https://en.wikipedia.org/wiki/Push-up):
 
-![man-doing-push-up-vector-illustration](https://github.com/user-attachments/assets/4aa12180-c8b9-4f59-8b32-2aea33ea5f53)
-
-![How-Many-Push-ups-Should-You-Do-a-Day_cover](https://github.com/user-attachments/assets/2cf43d08-caeb-4182-8109-4999691d9078)
+![pullups-exercise](https://github.com/user-attachments/assets/3146a48d-1436-43d7-80e2-bf182c181f2a)
 
 ***
 
