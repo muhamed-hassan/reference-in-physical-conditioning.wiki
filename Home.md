@@ -6,6 +6,12 @@
 
 ***
 
+# Jogging:
+
+![young-man-running-outdoors](https://github.com/user-attachments/assets/60fa3bc5-4e2a-42ae-8de4-f8e9cdcf23c7)
+
+***
+
 # [Burpee](https://en.wikipedia.org/wiki/Burpee_(exercise)):
 
 ![BurpeeHobart2](https://github.com/user-attachments/assets/d94fde9e-4906-4e5b-bac5-312a85893a7a)
