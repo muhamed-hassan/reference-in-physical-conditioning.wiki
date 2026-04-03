@@ -29,7 +29,7 @@ Try to do the repetitions as mentioned in each cycle to get the maximum out of y
 
 ## OUTDOOR-MODE AKA in [public gardens](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-public-gardens) or [outdoor-gyms](https://github.com/muhamed-hassan/safe_planet/wiki/Equipped-public-gardens):
 
-* Jog slowly or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
+* [Jog slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#jogging) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
 
 * 20 repetitions of [burpee](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#burpee)
 
