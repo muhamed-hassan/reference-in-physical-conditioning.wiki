@@ -22,10 +22,6 @@ It helps in keeping away 🛡 from [depression](https://en.wikipedia.org/wiki/Ma
   - Walking in public gardens for 30 minutes. **`OR`**
   - [Jog slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#jogging) or [jump rope slowly](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#rope-jumping) in the fresh air
     - For 10 minutes at minimum till 20 minutes at maximum during the 2 days of the weekend.
-  
-* This basic item works for both biological types [males](https://en.wikipedia.org/wiki/Male) ♂️ and [females](https://en.wikipedia.org/wiki/Female) ♀️ considering the biological design differences. 
-
-* You can add extra items to the program later according to the [stamina](https://en.wikipedia.org/wiki/Endurance) of your body. 
 
 ***
 
