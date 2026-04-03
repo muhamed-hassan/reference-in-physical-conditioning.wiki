@@ -27,7 +27,7 @@ Try to do the repetitions as mentioned in each cycle to get the maximum out of y
 
 * 5 repetitions of [pull up](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#pull-up) or [handstand-on-the-wall](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki#handstand) for 30 seconds 
 
-## OUTDOOR-MODE AKA in public gardens or [outdoor-gyms](https://github.com/muhamed-hassan/safe_planet/wiki/Equipped-public-gardens):
+## OUTDOOR-MODE AKA in [public gardens](https://github.com/muhamed-hassan/safe_planet/wiki/Samples-of-public-gardens) or [outdoor-gyms](https://github.com/muhamed-hassan/safe_planet/wiki/Equipped-public-gardens):
 
 * [Slow jogging](https://www.wikihow.com/Start-Jogging) or jump-in-your-place-slowly for 20 minutes to get your body well warmed up
 
