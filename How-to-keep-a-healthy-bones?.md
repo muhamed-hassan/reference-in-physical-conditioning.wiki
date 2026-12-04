@@ -2,7 +2,7 @@ By having `calcium-rich` foods as milk, cheese or eggs.
 
 ***
 
-![lakeland-whole-milk](https://github.com/user-attachments/assets/1a14f637-1b46-4d8e-8563-ccbfdb2846e6)
+![custom-milk-cartons](https://github.com/user-attachments/assets/3c36985e-c84a-4836-b85c-e13882e2b7dc)
 
 ![d297aac82844a293b7275e09129b1df7e1be4b4b](https://github.com/user-attachments/assets/0c91c7ba-2f30-46da-91c5-4a8df6af3e89)
 
