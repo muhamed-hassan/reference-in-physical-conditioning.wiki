@@ -1,0 +1,1 @@
+By having `calcium-rich` foods as milk, cheese or eggs.
