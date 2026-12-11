@@ -13,3 +13,7 @@ Staying well-hydrated keeps your body running smoothly, supporting everything fr
 * **Joint and tissue cushioning:** Fluids lubricate joints and help cushion sensitive tissues while carrying oxygen and nutrients through your blood.
 
 * **Weight and appetite support:** Drinking water especially before meals or in place of sugary drinks can boost fullness and lower overall calorie intake.
+
+***
+
+![pr5mjav26JEqrCeuUETxvf](https://github.com/user-attachments/assets/ff769114-d723-4dee-848a-2aca258811e1)
