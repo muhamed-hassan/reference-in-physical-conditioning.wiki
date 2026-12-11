@@ -56,7 +56,7 @@ Nice to have a look at [`Human digestive system`](https://en.wikipedia.org/wiki/
 
 * [How to keep a healthy bones?](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/How-to-keep-a-healthy-bones%3F)
 
-* Drink [water](https://en.wikipedia.org/wiki/Water) to hydrate your [body](https://en.wikipedia.org/wiki/Human_body) well.
+* Drink moderate amount of water to [hydrate](https://github.com/muhamed-hassan/reference-in-physical-conditioning/wiki/Hydration) your body well.
 
 * Check the [vitamins](https://en.wikipedia.org/wiki/Vitamin) table.
 
